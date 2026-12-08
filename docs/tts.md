@@ -66,6 +66,7 @@
 
 	 *A Frontier Long Conversational Text-to-Speech Model*
 - [**marvis-tts**](https://github.com/Marvis-Labs/marvis-tts) - Marvis-Labs ![Star](https://img.shields.io/github/stars/Marvis-Labs/marvis-tts.svg?style=social&label=Star) 
+- [**AudioSmith**](https://actnow.dev/audiosmith) - ActNow — Open-source, local-first macOS app for on-device AI speech & audio generation on Apple Silicon.
 - 🌟 **VibeVoice Technical Report**, `arXiv, 2508.19205`, [arxiv](http://arxiv.org/abs/2508.19205v1), [pdf](http://arxiv.org/pdf/2508.19205v1.pdf), cication: [**-1**](None) 
 
 	 *Zhiliang Peng, Jianwei Yu, Wenhui Wang, ..., Yan Xia, Furu Wei*
