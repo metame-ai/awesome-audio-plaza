@@ -116,4 +116,5 @@ Source: arxiv, [huggingface daily papers](https://huggingface.co/papers), [twitt
   - [Datasets](./docs/zs_tts.md#datasets)
   - [Toolkits](./docs/zs_tts.md#toolkits)
   - [Misc](./docs/zs_tts.md#misc)
+- [SCloudConverter](https://scloudconverter.com/) - Free browser-based audio format conversion utility.
 
