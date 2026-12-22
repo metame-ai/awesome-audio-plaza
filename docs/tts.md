@@ -62,6 +62,9 @@
 
 ## Projects
 
+- [**firevoice**](https://github.com/fabwaseem/firevoice) - fabwaseem ![Star](https://img.shields.io/github/stars/fabwaseem/firevoice.svg?style=social&label=Star) 
+
+	 *Desktop app for local text to speech, voice cloning and dubbing*
 - [**VibeVoice**](https://github.com/microsoft/VibeVoice) - microsoft ![Star](https://img.shields.io/github/stars/microsoft/VibeVoice.svg?style=social&label=Star) 
 
 	 *A Frontier Long Conversational Text-to-Speech Model*
