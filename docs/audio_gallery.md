@@ -66,6 +66,7 @@
 - [**mlx-audio**](https://github.com/Blaizzy/mlx-audio) - Blaizzy ![Star](https://img.shields.io/github/stars/Blaizzy/mlx-audio.svg?style=social&label=Star) 
 - [Speaker Verification with ECAPA-TDNN embeddings on Voxceleb](https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb)  🤗 
 - [**wavesurfer**](https://github.com/pengzhendong/wavesurfer) - pengzhendong ![Star](https://img.shields.io/github/stars/pengzhendong/wavesurfer.svg?style=social&label=Star) 
+- [vibe-embed v1.3: Open CPU ONNX text-to-music retrieval model (35 MB audio + 664 MB search, 8 languages, Apache-2.0) and GPU teacher](https://huggingface.co/Divi19/vibe-embed) 🤗 · ([teacher](https://huggingface.co/Divi19/vibe-embed-teacher), [demo](https://huggingface.co/spaces/Divi19/vibe-search))
 
 ## Datasets
 
@@ -84,6 +85,7 @@
 
 	 *Kai Li, Wendi Sang, Chang Zeng, ..., Guo Chen, Xiaolin Hu* · ([cslikai](https://cslikai.cn/SonicSim/)) · ([SonicSim](https://github.com/JusperLee/SonicSim) - JusperLee) ![Star](https://img.shields.io/github/stars/JusperLee/SonicSim.svg?style=social&label=Star) · ([mp.weixin.qq](https://mp.weixin.qq.com/s/7tZDu5nDBoG1h0YuXA1C2g))
 - [NCSSD dataset and collecting pipeline to handle TV shows.](https://huggingface.co/datasets/walkerhyf/NCSSD)  🤗 
+- [VibeBench: Text-to-music retrieval benchmark pairing 500 real music requests (CPCD) with 1,831 Creative Commons 30-second music excerpts (CC BY 4.0)](https://huggingface.co/datasets/Divi19/vibebench) 🤗
 - [电台直播](https://www.radio.cn/pc-portal/erji/radioStation.html) 
 - **EmotionCaps: Enhancing Audio Captioning Through Emotion-Augmented Data 
   Generation**, `arXiv, 2410.12028`, [arxiv](http://arxiv.org/abs/2410.12028v1), [pdf](http://arxiv.org/pdf/2410.12028v1.pdf), cication: [**-1**](None)
